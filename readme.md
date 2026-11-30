@@ -22,11 +22,11 @@ new-item " The rain - Kita dan ketidakmungkinan.mp3"
 
 new-item " The rain - Sepanjang jalan kenangan.mp3 "
 
-new-item " The rain - Terjebak Bersama.mp3
+new-item " The rain - Terjebak Bersama.mp3"
 
 new-item "Slank - Foto dalam dompet.mp3"
 
-new=item "Slank - Ku Tak bisa.mp3"
+new-item "Slank - Ku Tak bisa.mp3"
 
 new-item "Slank - Seperti para koruptor.mp3"
 
@@ -36,7 +36,7 @@ new-item "Slank - Terlalu Manis.mp3"
 
 new-item "Dewa19 - Mahadewi.mp3"
 
-new=item "Dewa19 - Roman Picisan.mp3"
+new-item "Dewa19 - Roman Picisan.mp3"
 
 new-item "Dewa19 - Separuh Nafas.mp3"
 
@@ -46,7 +46,7 @@ new-item "Dewa19 - Angin.mp3"
 
 new-item "SheilOn7 - Berhenti Berharap.mp3"
 
-new=item "SheilaOn7 - Sephia.mp3"
+new-item "SheilaOn7 - Sephia.mp3"
 
 new-item "SheilaOn7 - Anugerah terindah.mp3"
 
